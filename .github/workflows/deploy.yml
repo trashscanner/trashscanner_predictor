@@ -100,6 +100,7 @@ jobs:
           cat > .env << 'ENVEOF'
           CONFIG_PATH=${{ vars.CONFIG_PATH }}
           AUTH__TOKEN=${{ secrets.AUTH_TOKEN }}
+          FILESTORE__ENDPOINT=${{ vars.FILESTORE_ENDPOINT }}
           ENVEOF
           
           mkdir -p config logs
